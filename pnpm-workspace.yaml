@@ -1,0 +1,11 @@
+allowBuilds:
+  '@google/genai': true
+  protobufjs: true
+  sharp: true
+  unrs-resolver: true
+minimumReleaseAgeExclude:
+  - '@elevenlabs/client@1.8.0'
+  - '@elevenlabs/react@1.6.2'
+onlyBuiltDependencies:
+  - sharp
+  - unrs-resolver

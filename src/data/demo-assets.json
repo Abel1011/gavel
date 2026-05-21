@@ -1,0 +1,145 @@
+{
+  "generatedAt": "2026-05-21T05:22:56.640Z",
+  "ttsModel": "eleven_v3",
+  "liveAuction": {
+    "auctionId": "vintage-rolex-1965",
+    "voiceId": "ZKA8SsqmKXKpyutNVNS0",
+    "voiceName": "Captain Elias Reed",
+    "initialBid": 67500,
+    "finalBid": 85000,
+    "timeline": [
+      {
+        "id": "demo-open",
+        "atMs": 0,
+        "phase": "story",
+        "currentBid": 67500,
+        "nextAsk": 70000,
+        "energy": 34,
+        "message": "[excited, fast-paced] Ladies and gentlemen, we are LIVE! Sixty-seven five is the opening on this stunning 1965 Submariner. Who gives me seventy? Who gives me seventy thousand? Don't let this one slip away!",
+        "audioUrl": "/demo/audio/vintage-rolex-1965-demo-open.mp3",
+        "displayMessage": "Ladies and gentlemen, we are LIVE! Sixty-seven five is the opening on this stunning 1965 Submariner. Who gives me seventy? Who gives me seventy thousand? Don't let this one slip away!"
+      },
+      {
+        "id": "demo-bid-70000",
+        "atMs": 9000,
+        "phase": "bidding",
+        "bidder": "London Collector",
+        "amount": 70000,
+        "currentBid": 70000,
+        "nextAsk": 72500,
+        "energy": 48,
+        "method": "button",
+        "message": "[energetic] Seventy thousand! Thank you, London Collector! We have seventy, do I hear seventy-two five? Who gives me seventy-two five? The gilt dial is calling — who's next?",
+        "audioUrl": "/demo/audio/vintage-rolex-1965-demo-bid-70000.mp3",
+        "displayMessage": "Seventy thousand! Thank you, London Collector! We have seventy, do I hear seventy-two five? Who gives me seventy-two five? The gilt dial is calling — who's next?"
+      },
+      {
+        "id": "demo-bid-72500",
+        "atMs": 18000,
+        "phase": "bidding",
+        "bidder": "Private Paddle 14",
+        "amount": 72500,
+        "currentBid": 72500,
+        "nextAsk": 75000,
+        "energy": 61,
+        "method": "voice",
+        "message": "[building intensity] Seventy-two five from Private Paddle Fourteen! Who gives me seventy-five? Seventy-five thousand for a meters-first dial? Come on, collectors, you know what this is worth! Who gives me seventy-five?",
+        "audioUrl": "/demo/audio/vintage-rolex-1965-demo-bid-72500.mp3",
+        "displayMessage": "Seventy-two five from Private Paddle Fourteen! Who gives me seventy-five? Seventy-five thousand for a meters-first dial? Come on, collectors, you know what this is worth! Who gives me seventy-five?"
+      },
+      {
+        "id": "demo-bid-75000",
+        "atMs": 28000,
+        "phase": "bidding",
+        "bidder": "EuroWatch Co.",
+        "amount": 75000,
+        "currentBid": 75000,
+        "nextAsk": 80000,
+        "energy": 72,
+        "method": "button",
+        "message": "[urgent, rapid] Seventy-five thousand with EuroWatch! I have seventy-five, who gives me eighty? Eighty thousand! Two paddles in the air — who wants it more? Eighty thousand, anyone?",
+        "audioUrl": "/demo/audio/vintage-rolex-1965-demo-bid-75000.mp3",
+        "displayMessage": "Seventy-five thousand with EuroWatch! I have seventy-five, who gives me eighty? Eighty thousand! Two paddles in the air — who wants it more? Eighty thousand, anyone?"
+      },
+      {
+        "id": "demo-bid-80000",
+        "atMs": 38000,
+        "phase": "closing",
+        "bidder": "New York Room",
+        "amount": 80000,
+        "currentBid": 80000,
+        "nextAsk": 85000,
+        "energy": 85,
+        "method": "voice",
+        "message": "[commanding, electric] Eighty thousand from the New York room! We are at EIGHTY! Who gives me eighty-five? This is YOUR moment — eighty-five thousand and it's yours! Who gives me eighty-five?",
+        "audioUrl": "/demo/audio/vintage-rolex-1965-demo-bid-80000.mp3",
+        "displayMessage": "Eighty thousand from the New York room! We are at EIGHTY! Who gives me eighty-five? This is YOUR moment — eighty-five thousand and it's yours! Who gives me eighty-five?"
+      },
+      {
+        "id": "demo-bid-85000",
+        "atMs": 48000,
+        "phase": "closing",
+        "bidder": "Private Paddle 14",
+        "amount": 85000,
+        "currentBid": 85000,
+        "nextAsk": 87500,
+        "energy": 94,
+        "method": "button",
+        "message": "[thrilled, peak energy] Eighty-five thousand! Private Paddle Fourteen is BACK! Eighty-five thousand dollars! Do I hear eighty-seven five? Anyone? Last chance — eighty-seven five?",
+        "audioUrl": "/demo/audio/vintage-rolex-1965-demo-bid-85000.mp3",
+        "displayMessage": "Eighty-five thousand! Private Paddle Fourteen is BACK! Eighty-five thousand dollars! Do I hear eighty-seven five? Anyone? Last chance — eighty-seven five?"
+      },
+      {
+        "id": "demo-sold",
+        "atMs": 58000,
+        "phase": "sold",
+        "bidder": "Private Paddle 14",
+        "amount": 85000,
+        "currentBid": 85000,
+        "energy": 100,
+        "method": "button",
+        "message": "[dramatic pause, triumphant] Eighty-five thousand going once... going twice... SOLD! Sold for eighty-five thousand dollars to Private Paddle Fourteen! What a result! Congratulations!",
+        "audioUrl": "/demo/audio/vintage-rolex-1965-demo-sold.mp3",
+        "displayMessage": "Eighty-five thousand going once... going twice... SOLD! Sold for eighty-five thousand dollars to Private Paddle Fourteen! What a result! Congratulations!"
+      }
+    ]
+  },
+  "stories": {
+    "vintage-rolex-1965": {
+      "storyScript": "[reverent] Before you is a 1965 Rolex Submariner Ref. 5513, a meters-first gilt dial icon with the kind of patina collectors spend years chasing. [warm nostalgia] For three decades it lived on the wrist of a Navy diver, moving from Mediterranean light to Pacific depth, gathering each mark honestly rather than theatrically. The case carries the quiet evidence of salt, steel, coral, and service. The dial remains beautifully balanced, the hands match with age, and the whole watch has the rare confidence of an object that never needed to pretend. [building anticipation] Tonight it enters the room not as a safe queen, but as a working instrument with a life behind it and serious collectors in front of it.",
+      "storyEmotions": [
+        "[reverent]",
+        "[building anticipation]",
+        "[commanding]"
+      ],
+      "voiceDesignPrompt": "A mature British-American auction narrator with weathered warmth, polished authority, low cinematic resonance, crisp pacing, and flashes of controlled excitement.",
+      "voiceId": "ZKA8SsqmKXKpyutNVNS0",
+      "voiceName": "Captain Elias Reed",
+      "audioStoryUrl": "/demo/audio/vintage-rolex-1965-story.mp3"
+    },
+    "banksy-original-2008": {
+      "storyScript": "[intrigued] This signed Banksy Girl with Balloon screen print comes from the limited edition of one hundred and fifty, authenticated by Pest Control and preserved with unusual care. [intimate] It was acquired from a Shoreditch gallery opening in 2008 by a street art photographer who traded months of documentation work for the piece, then kept it in a Camden flat as the image moved from underground signal to global emblem. The paper, color, and certificate remain the anchors, but the real force is cultural memory: love, loss, rebellion, and the instant recognition of an image that changed the market around it. [electric] For collectors of contemporary art, this is not just a print. It is a timestamp from the moment street art became history.",
+      "storyEmotions": [
+        "[intrigued]",
+        "[intimate]",
+        "[electric]"
+      ],
+      "voiceDesignPrompt": "A poised London gallery narrator with refined clarity, intelligent restraint, subtle edge, elegant pacing, and emotional lift for contemporary art reveals.",
+      "voiceId": "kDZsBr6Y84Q7bKlMXfb2",
+      "voiceName": "Mara Voss Gallery",
+      "audioStoryUrl": "/demo/audio/banksy-original-2008-story.mp3"
+    },
+    "ferrari-250-gt-model": {
+      "storyScript": "[admiring] This 1:8 scale Ferrari 250 GT SWB is a miniature only in size. Its presence is pure Maranello. [technical pride] Commissioned by a Formula 1 engineer who worked close to the factory world of the nineteen-nineties, it was built with access to original blueprints and an obsessive commitment to mechanical truth. More than two thousand hours sit inside the wire routing, cockpit finish, engine bay detail, and body proportions. Every surface has been treated as if the model were preparing for inspection under pit lane lights. [thrilled] For a Ferrari collector, this is not a desk ornament. It is a hand-built tribute to one of the most beautiful competition cars ever made.",
+      "storyEmotions": [
+        "[admiring]",
+        "[technical pride]",
+        "[thrilled]"
+      ],
+      "voiceDesignPrompt": "A charismatic Italian-English motorsport narrator with warm baritone energy, precise technical authority, romantic pacing, and rising excitement for collector cars.",
+      "voiceId": "DvnNNPwusrSaw8gE3wZK",
+      "voiceName": "Enzo Vale",
+      "audioStoryUrl": "/demo/audio/ferrari-250-gt-model-story.mp3"
+    }
+  }
+}
